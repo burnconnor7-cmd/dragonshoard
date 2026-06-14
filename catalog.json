@@ -1,0 +1,674 @@
+[
+  {
+    "id": "iron-longsword",
+    "name": "Iron Longsword",
+    "category": "weapons",
+    "rarity": "Common",
+    "price": 45,
+    "stock": 6,
+    "type": "sword",
+    "tags": [
+      "melee",
+      "blade"
+    ],
+    "desc": "A reliable battlefield sword with a worn leather grip.",
+    "baseStock": 6,
+    "image": "/images/iron-longsword.png"
+  },
+  {
+    "id": "hunters-shortbow",
+    "name": "Hunter's Shortbow",
+    "category": "weapons",
+    "rarity": "Common",
+    "price": 35,
+    "stock": 4,
+    "type": "bow",
+    "tags": [
+      "ranged",
+      "wood"
+    ],
+    "desc": "Light yew bow, quiet enough for forest work.",
+    "baseStock": 4,
+    "image": "/images/hunters-shortbow.png"
+  },
+  {
+    "id": "dwarven-war-axe",
+    "name": "Dwarven War Axe",
+    "category": "weapons",
+    "rarity": "Uncommon",
+    "price": 120,
+    "stock": 3,
+    "type": "axe",
+    "tags": [
+      "melee",
+      "heavy"
+    ],
+    "desc": "Broad iron head, rune-notched by a mountain smith.",
+    "baseStock": 3,
+    "image": "/images/dwarven-war-axe.png"
+  },
+  {
+    "id": "shadowed-twin-dagger",
+    "name": "Shadowed Twin Dagger",
+    "category": "weapons",
+    "rarity": "Rare",
+    "price": 420,
+    "stock": 2,
+    "type": "dagger",
+    "tags": [
+      "stealth",
+      "dual"
+    ],
+    "desc": "Paired black-steel daggers that drink the torchlight.",
+    "baseStock": 2,
+    "image": "/images/shadowed-twin-dagger.png"
+  },
+  {
+    "id": "oathfire-greatsword",
+    "name": "Oathfire Greatsword",
+    "category": "weapons",
+    "rarity": "Rare",
+    "price": 690,
+    "stock": 1,
+    "type": "rare_sword",
+    "tags": [
+      "two-handed",
+      "fire"
+    ],
+    "desc": "A silver blade with an ember glow along the fuller.",
+    "baseStock": 1,
+    "image": "/images/oathfire-greatsword.png"
+  },
+  {
+    "id": "dragonbone-spear",
+    "name": "Dragonbone Spear",
+    "category": "weapons",
+    "rarity": "Very Rare",
+    "price": 950,
+    "stock": 1,
+    "type": "spear",
+    "tags": [
+      "reach",
+      "dragon"
+    ],
+    "desc": "A pale spear carved from ancient dragonbone.",
+    "baseStock": 1,
+    "image": "/images/dragonbone-spear.png"
+  },
+  {
+    "id": "chainmail-hauberk",
+    "name": "Chainmail Hauberk",
+    "category": "armour",
+    "rarity": "Common",
+    "price": 75,
+    "stock": 5,
+    "type": "chainmail",
+    "tags": [
+      "medium",
+      "steel"
+    ],
+    "desc": "Interlocking rings with patched shoulders.",
+    "baseStock": 5,
+    "image": "/images/chainmail-hauberk.png"
+  },
+  {
+    "id": "steel-kite-shield",
+    "name": "Steel Kite Shield",
+    "category": "armour",
+    "rarity": "Common",
+    "price": 55,
+    "stock": 4,
+    "type": "shield",
+    "tags": [
+      "shield",
+      "steel"
+    ],
+    "desc": "Tall steel shield with a blackened wooden core.",
+    "baseStock": 4,
+    "image": "/images/steel-kite-shield.png"
+  },
+  {
+    "id": "ranger-leather-armour",
+    "name": "Ranger Leather Armour",
+    "category": "armour",
+    "rarity": "Uncommon",
+    "price": 110,
+    "stock": 3,
+    "type": "leather",
+    "tags": [
+      "light",
+      "stealth"
+    ],
+    "desc": "Boiled leather armour with green travelling straps.",
+    "baseStock": 3,
+    "image": "/images/ranger-leather-armour.png"
+  },
+  {
+    "id": "guardian-plate-armour",
+    "name": "Guardian Plate Armour",
+    "category": "armour",
+    "rarity": "Rare",
+    "price": 780,
+    "stock": 2,
+    "type": "plate",
+    "tags": [
+      "heavy",
+      "plate"
+    ],
+    "desc": "Mirror-bright plate with engraved warding lines.",
+    "baseStock": 2,
+    "image": "/images/guardian-plate-armour.png"
+  },
+  {
+    "id": "helm-of-night-watch",
+    "name": "Helm of Night Watch",
+    "category": "armour",
+    "rarity": "Uncommon",
+    "price": 180,
+    "stock": 2,
+    "type": "helm",
+    "tags": [
+      "helmet",
+      "vision"
+    ],
+    "desc": "A closed helm with a crescent eye slit.",
+    "baseStock": 2,
+    "image": "/images/helm-of-night-watch.png"
+  },
+  {
+    "id": "frostguard-tower-shield",
+    "name": "Frostguard Tower Shield",
+    "category": "armour",
+    "rarity": "Rare",
+    "price": 540,
+    "stock": 1,
+    "type": "rare_shield",
+    "tags": [
+      "shield",
+      "frost"
+    ],
+    "desc": "A heavy shield rimed with pale blue cold.",
+    "baseStock": 1,
+    "image": "/images/frostguard-tower-shield.png"
+  },
+  {
+    "id": "minor-healing-potion",
+    "name": "Minor Healing Potion",
+    "category": "potions",
+    "rarity": "Common",
+    "price": 50,
+    "stock": 10,
+    "type": "red_potion",
+    "tags": [
+      "healing",
+      "red"
+    ],
+    "desc": "A warm red potion that smells faintly of cinnamon.",
+    "baseStock": 10,
+    "image": "/images/minor-healing-potion.png"
+  },
+  {
+    "id": "greater-healing-potion",
+    "name": "Greater Healing Potion",
+    "category": "potions",
+    "rarity": "Uncommon",
+    "price": 150,
+    "stock": 5,
+    "type": "red_potion_big",
+    "tags": [
+      "healing",
+      "greater"
+    ],
+    "desc": "Thicker than a normal healing draught and brighter at the edge.",
+    "baseStock": 5,
+    "image": "/images/greater-healing-potion.png"
+  },
+  {
+    "id": "potion-giant-strength",
+    "name": "Potion of Giant Strength",
+    "category": "potions",
+    "rarity": "Rare",
+    "price": 480,
+    "stock": 2,
+    "type": "orange_potion",
+    "tags": [
+      "strength",
+      "buff"
+    ],
+    "desc": "Amber liquid that pulses like a giant heartbeat.",
+    "baseStock": 2,
+    "image": "/images/potion-giant-strength.png"
+  },
+  {
+    "id": "elixir-invisibility",
+    "name": "Elixir of Invisibility",
+    "category": "potions",
+    "rarity": "Rare",
+    "price": 520,
+    "stock": 2,
+    "type": "clear_potion",
+    "tags": [
+      "stealth",
+      "magic"
+    ],
+    "desc": "A glassy potion that vanishes when left still.",
+    "baseStock": 2,
+    "image": "/images/elixir-invisibility.png"
+  },
+  {
+    "id": "moonlight-mana-draught",
+    "name": "Moonlight Mana Draught",
+    "category": "potions",
+    "rarity": "Uncommon",
+    "price": 210,
+    "stock": 4,
+    "type": "blue_potion",
+    "tags": [
+      "mana",
+      "arcane"
+    ],
+    "desc": "Blue liquid filled with drifting silver flecks.",
+    "baseStock": 4,
+    "image": "/images/moonlight-mana-draught.png"
+  },
+  {
+    "id": "dragonblood-flask",
+    "name": "Dragonblood Flask",
+    "category": "potions",
+    "rarity": "Very Rare",
+    "price": 900,
+    "stock": 1,
+    "type": "dragon_potion",
+    "tags": [
+      "dragon",
+      "fire"
+    ],
+    "desc": "Black-red ichor sealed in dragonhide cord.",
+    "baseStock": 1,
+    "image": "/images/dragonblood-flask.png"
+  },
+  {
+    "id": "ring-spell-turning",
+    "name": "Ring of Spell Turning",
+    "category": "rare",
+    "rarity": "Rare",
+    "price": 760,
+    "stock": 1,
+    "type": "ring",
+    "tags": [
+      "ring",
+      "defence"
+    ],
+    "desc": "A gold ring set with a mirrored violet stone.",
+    "baseStock": 1,
+    "image": "/images/ring-spell-turning.png"
+  },
+  {
+    "id": "amulet-sun-warden",
+    "name": "Amulet of the Sun Warden",
+    "category": "rare",
+    "rarity": "Rare",
+    "price": 640,
+    "stock": 1,
+    "type": "amulet",
+    "tags": [
+      "holy",
+      "light"
+    ],
+    "desc": "A sun-shaped pendant that stays warm at night.",
+    "baseStock": 1,
+    "image": "/images/amulet-sun-warden.png"
+  },
+  {
+    "id": "crystal-seers-orb",
+    "name": "Crystal Seer's Orb",
+    "category": "rare",
+    "rarity": "Very Rare",
+    "price": 1150,
+    "stock": 1,
+    "type": "orb",
+    "tags": [
+      "divination",
+      "crystal"
+    ],
+    "desc": "A smoky crystal sphere with a storm trapped inside.",
+    "baseStock": 1,
+    "image": "/images/crystal-seers-orb.png"
+  },
+  {
+    "id": "cloak-raven-lord",
+    "name": "Cloak of the Raven Lord",
+    "category": "rare",
+    "rarity": "Rare",
+    "price": 830,
+    "stock": 1,
+    "type": "cloak",
+    "tags": [
+      "cloak",
+      "stealth"
+    ],
+    "desc": "A black feathered cloak that rustles without wind.",
+    "baseStock": 1,
+    "image": "/images/cloak-raven-lord.png"
+  },
+  {
+    "id": "tome-forbidden-embers",
+    "name": "Tome of Forbidden Embers",
+    "category": "rare",
+    "rarity": "Very Rare",
+    "price": 1250,
+    "stock": 1,
+    "type": "tome",
+    "tags": [
+      "book",
+      "fire"
+    ],
+    "desc": "A sealed tome with glowing cracks across its spine.",
+    "baseStock": 1,
+    "image": "/images/tome-forbidden-embers.png"
+  },
+  {
+    "id": "boots-silent-steps",
+    "name": "Boots of Silent Steps",
+    "category": "rare",
+    "rarity": "Uncommon",
+    "price": 290,
+    "stock": 2,
+    "type": "boots",
+    "tags": [
+      "stealth",
+      "boots"
+    ],
+    "desc": "Soft black boots lined with moonmoth silk.",
+    "baseStock": 2,
+    "image": "/images/boots-silent-steps.png"
+  },
+  {
+    "id": "rope-bundle",
+    "name": "Rope Bundle",
+    "category": "common",
+    "rarity": "Common",
+    "price": 10,
+    "stock": 8,
+    "type": "rope",
+    "tags": [
+      "utility",
+      "rope"
+    ],
+    "desc": "Fifty feet of hemp rope, oiled against rain.",
+    "baseStock": 8,
+    "image": "/images/rope-bundle.png"
+  },
+  {
+    "id": "iron-rations",
+    "name": "Iron Rations",
+    "category": "common",
+    "rarity": "Common",
+    "price": 6,
+    "stock": 10,
+    "type": "rations",
+    "tags": [
+      "food",
+      "travel"
+    ],
+    "desc": "Wrapped hardbread, dried meat and travel cheese.",
+    "baseStock": 10,
+    "image": "/images/iron-rations.png"
+  },
+  {
+    "id": "torch-pack",
+    "name": "Torch Pack",
+    "category": "common",
+    "rarity": "Common",
+    "price": 5,
+    "stock": 12,
+    "type": "torch",
+    "tags": [
+      "light",
+      "fire"
+    ],
+    "desc": "Five pitch-soaked torches bound with twine.",
+    "baseStock": 12,
+    "image": "/images/torch-pack.png"
+  },
+  {
+    "id": "bedroll-strap",
+    "name": "Bedroll & Strap",
+    "category": "common",
+    "rarity": "Common",
+    "price": 15,
+    "stock": 6,
+    "type": "bedroll",
+    "tags": [
+      "camp",
+      "travel"
+    ],
+    "desc": "A rolled wool blanket with weathered leather straps.",
+    "baseStock": 6,
+    "image": "/images/bedroll-strap.png"
+  },
+  {
+    "id": "lockpick-set",
+    "name": "Lockpick Set",
+    "category": "common",
+    "rarity": "Common",
+    "price": 30,
+    "stock": 4,
+    "type": "lockpick",
+    "tags": [
+      "tools",
+      "thieves"
+    ],
+    "desc": "Slender picks hidden inside a brass clasp case.",
+    "baseStock": 4,
+    "image": "/images/lockpick-set.png"
+  },
+  {
+    "id": "simple-map-case",
+    "name": "Simple Map Case",
+    "category": "common",
+    "rarity": "Common",
+    "price": 18,
+    "stock": 4,
+    "type": "mapcase",
+    "tags": [
+      "travel",
+      "maps"
+    ],
+    "desc": "Waxed leather tube for maps and contracts.",
+    "baseStock": 4,
+    "image": "/images/simple-map-case.png"
+  },
+  {
+    "id": "adventurers-backpack",
+    "name": "Adventurer's Backpack",
+    "category": "gear",
+    "rarity": "Common",
+    "price": 25,
+    "stock": 5,
+    "type": "backpack",
+    "tags": [
+      "travel",
+      "storage"
+    ],
+    "desc": "Sturdy pack with loops for tools and bedrolls.",
+    "baseStock": 5,
+    "image": "/images/adventurers-backpack.png"
+  },
+  {
+    "id": "grappling-hook",
+    "name": "Grappling Hook",
+    "category": "gear",
+    "rarity": "Common",
+    "price": 20,
+    "stock": 5,
+    "type": "hook",
+    "tags": [
+      "climbing",
+      "metal"
+    ],
+    "desc": "Four-pronged hook with scratched iron points.",
+    "baseStock": 5,
+    "image": "/images/grappling-hook.png"
+  },
+  {
+    "id": "lantern-clear-oil",
+    "name": "Lantern of Clear Oil",
+    "category": "gear",
+    "rarity": "Common",
+    "price": 28,
+    "stock": 4,
+    "type": "lantern",
+    "tags": [
+      "light",
+      "oil"
+    ],
+    "desc": "A brass lantern with thick rippled glass.",
+    "baseStock": 4,
+    "image": "/images/lantern-clear-oil.png"
+  },
+  {
+    "id": "alchemist-kit",
+    "name": "Alchemist's Kit",
+    "category": "gear",
+    "rarity": "Uncommon",
+    "price": 190,
+    "stock": 2,
+    "type": "alchemy",
+    "tags": [
+      "crafting",
+      "glass"
+    ],
+    "desc": "Bottles, burners and powders packed in a velvet tray.",
+    "baseStock": 2,
+    "image": "/images/alchemist-kit.png"
+  },
+  {
+    "id": "climbers-spikes",
+    "name": "Climber's Spikes",
+    "category": "gear",
+    "rarity": "Common",
+    "price": 22,
+    "stock": 5,
+    "type": "spikes",
+    "tags": [
+      "climbing",
+      "metal"
+    ],
+    "desc": "Iron boot spikes and hand pins for stone walls.",
+    "baseStock": 5,
+    "image": "/images/climbers-spikes.png"
+  },
+  {
+    "id": "enchanted-compass",
+    "name": "Enchanted Compass",
+    "category": "gear",
+    "rarity": "Rare",
+    "price": 360,
+    "stock": 1,
+    "type": "compass",
+    "tags": [
+      "navigation",
+      "magic"
+    ],
+    "desc": "The needle points to whatever its holder fears most.",
+    "baseStock": 1,
+    "image": "/images/enchanted-compass.png"
+  },
+  {
+    "id": "honeyed-mead-jug",
+    "name": "Honeyed Mead Jug",
+    "category": "tavern",
+    "rarity": "Common",
+    "price": 8,
+    "stock": 8,
+    "type": "jug",
+    "tags": [
+      "drink",
+      "tavern"
+    ],
+    "desc": "Sweet mead in a clay jug sealed with red wax.",
+    "baseStock": 8,
+    "image": "/images/honeyed-mead-jug.png"
+  },
+  {
+    "id": "roast-boar-platter",
+    "name": "Roast Boar Platter",
+    "category": "tavern",
+    "rarity": "Common",
+    "price": 18,
+    "stock": 6,
+    "type": "boar",
+    "tags": [
+      "food",
+      "feast"
+    ],
+    "desc": "A hot platter of roast boar, apples and crackling.",
+    "baseStock": 6,
+    "image": "/images/roast-boar-platter.png"
+  },
+  {
+    "id": "elven-sweetbread",
+    "name": "Elven Sweetbread",
+    "category": "tavern",
+    "rarity": "Common",
+    "price": 12,
+    "stock": 6,
+    "type": "bread",
+    "tags": [
+      "food",
+      "elven"
+    ],
+    "desc": "Soft sweetbread glazed with forest honey.",
+    "baseStock": 6,
+    "image": "/images/elven-sweetbread.png"
+  },
+  {
+    "id": "dwarven-stew-bowl",
+    "name": "Dwarven Stew Bowl",
+    "category": "tavern",
+    "rarity": "Common",
+    "price": 10,
+    "stock": 6,
+    "type": "stew",
+    "tags": [
+      "food",
+      "warm"
+    ],
+    "desc": "Thick stew with root veg, pepper and dark beer.",
+    "baseStock": 6,
+    "image": "/images/dwarven-stew-bowl.png"
+  },
+  {
+    "id": "dragon-pepper-jerky",
+    "name": "Dragon Pepper Jerky",
+    "category": "tavern",
+    "rarity": "Uncommon",
+    "price": 25,
+    "stock": 4,
+    "type": "jerky",
+    "tags": [
+      "food",
+      "spicy"
+    ],
+    "desc": "Smoked meat dusted with dragon pepper ash.",
+    "baseStock": 4,
+    "image": "/images/dragon-pepper-jerky.png"
+  },
+  {
+    "id": "feast-token",
+    "name": "Feast Token",
+    "category": "tavern",
+    "rarity": "Rare",
+    "price": 80,
+    "stock": 2,
+    "type": "token",
+    "tags": [
+      "service",
+      "party"
+    ],
+    "desc": "A stamped coin good for one hero\u2019s feast at the bar.",
+    "baseStock": 2,
+    "image": "/images/feast-token.png"
+  }
+]

@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Dragon's Hoard — Live DND Store</title>
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body class="theme-weapons">
+  <div class="top-strip">
+    <label class="top-search">
+      <span>Search</span>
+      <input id="globalSearch" type="search" placeholder="Search weapons, potions, armour..." autocomplete="off" />
+    </label>
+    <div class="top-actions">
+      <button class="ghost-link" id="dmButton" type="button">DM Reset</button>
+      <span class="signin">Sign In</span>
+      <span class="sale-pill">Live Store</span>
+      <button class="basket-shortcut" id="openBasket" type="button"><span id="basketTotalTop">0 gp</span> <span class="cart-symbol">▰</span></button>
+    </div>
+  </div>
+
+  <header class="brand-hero">
+    <div class="logo-plaque">
+      <div class="logo-kicker">The</div>
+      <h1>Dragon's Hoard</h1>
+      <p>Live campaign market</p>
+    </div>
+  </header>
+
+  <nav class="category-nav" id="categoryNav" aria-label="Shop categories"></nav>
+
+  <main>
+    <section class="category-hero" id="categoryHero">
+      <div class="hero-copy">
+        <span class="eyebrow">Now browsing</span>
+        <h2 id="categoryTitle">Armoury of Blades</h2>
+        <p id="categoryDescription">Steel, ash wood and old blood.</p>
+      </div>
+      <div class="live-panel">
+        <span class="pulse"></span>
+        <div>
+          <strong>Live stock enabled</strong>
+          <p>When a player adds an item, the stock changes for everyone instantly.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="controls-panel">
+      <div class="control-group">
+        <label for="rarityFilter">Rarity</label>
+        <select id="rarityFilter">
+          <option value="all">All rarities</option>
+          <option value="Common">Common</option>
+          <option value="Uncommon">Uncommon</option>
+          <option value="Rare">Rare</option>
+          <option value="Very Rare">Very Rare</option>
+          <option value="Legendary">Legendary</option>
+        </select>
+      </div>
+      <div class="control-group">
+        <label for="tagFilter">Type</label>
+        <select id="tagFilter">
+          <option value="all">All types</option>
+        </select>
+      </div>
+      <div class="control-group price-control">
+        <label for="maxPrice">Max price: <span id="maxPriceLabel">Any</span></label>
+        <input id="maxPrice" type="range" min="0" max="1300" value="1300" step="10" />
+      </div>
+      <label class="stock-toggle">
+        <input id="hideEmpty" type="checkbox" checked />
+        Hide sold out items
+      </label>
+    </section>
+
+    <section class="results-line">
+      <div>
+        <strong id="resultCount">0</strong> goods available
+      </div>
+      <p id="pageHint">Unique items vanish from the shop the moment another player puts them in their basket.</p>
+    </section>
+
+    <section id="products" class="product-grid" aria-live="polite"></section>
+  </main>
+
+  <aside class="basket-drawer" id="basketDrawer" aria-label="Basket">
+    <div class="basket-header">
+      <div>
+        <span class="eyebrow">Reserved stock</span>
+        <h2>Your Basket</h2>
+      </div>
+      <button id="closeBasket" type="button" class="icon-button" aria-label="Close basket">×</button>
+    </div>
+    <div class="basket-note">
+      Items in your basket are removed from the live shop for other players. If the basket is left untouched, it returns to stock after a short time.
+    </div>
+    <div id="basketItems" class="basket-items"></div>
+    <div class="basket-footer">
+      <div class="basket-total"><span>Total</span><strong id="basketTotal">0 gp</strong></div>
+      <button id="checkoutButton" class="primary-button" type="button">Confirm Purchase</button>
+      <button id="clearButton" class="secondary-button" type="button">Return Items to Stock</button>
+    </div>
+  </aside>
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+
+  <div class="toast-wrap" id="toastWrap" aria-live="assertive"></div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>
